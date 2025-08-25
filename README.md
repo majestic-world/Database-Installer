@@ -2,6 +2,8 @@
 
 Instalador de banco de dados moderno desenvolvido em Java 17 com interface gráfica Swing. Automatiza a execução de scripts SQL de forma sequencial e confiável.
 
+<img src="assets/print.png" alt="">
+
 ## 🚀 Tecnologias
 
 - **Java 17** - Linguagem principal
